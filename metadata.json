@@ -1,0 +1,9 @@
+{
+  "name": "Academic Resource Hub",
+  "description": "A centralized portal for academic tools, research links, and interactive study resources.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
